@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{%block content%}
+<form action="" method="POST">
+    {% csrf_token %}
+    <div class="container">
+    <div class="mb-3">
+      <label for="message" class="form-label">Mesaj</label>
+      <input type="text" class="form-control" id="message" name="message">
+    </div>
+    <button type="submit" class="btn btn-primary">Tweet Gönder</button>
+  </div>
+  </form>
+{%endblock%}
